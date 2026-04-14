@@ -1,0 +1,20 @@
+# Code Composer Studio / Eclipse build artifacts
+Debug/
+Release/
+.launches/
+*.o
+*.obj
+*.out
+*.map
+*.d
+*.pp
+*.lst
+*.xml.bak
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
